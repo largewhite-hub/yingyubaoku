@@ -1,0 +1,6 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "url": "https://cdn.jsdelivr.net/gh/largewhite-hub/yingyubaoku@main/yingyubaoku.apk",
+  "notes": ["新增 Supabase 账号与云同步", "新增打开 App 自动检查更新"]
+}
