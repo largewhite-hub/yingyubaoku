@@ -1,6 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.1",
+  "versionCode": 6,
+  "versionName": "1.3.2",
   "url": "https://cdn.jsdelivr.net/gh/largewhite-hub/yingyubaoku@main/yingyubaoku.apk",
-  "notes": ["排行榜成绩改为每天首次打开自动同步", "登录成功后自动同步一次", "背完一轮自动更新排名"]
+  "notes": [
+    "我的页新增多账号：切换账号 / 退出登录 / 移除账号",
+    "登录过的账号自动记住，一键切换"
+  ]
 }
