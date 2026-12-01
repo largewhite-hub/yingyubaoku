@@ -1,7 +1,8 @@
 {
-  "versionCode": 8,
+  "versionCode": 9,
   "versionName": "1.3.4",
-  "url": "https://cdn.jsdelivr.net/gh/largewhite-hub/yingyubaoku@main/yingyubaoku-1.3.4.apk",
+  "buildId": "20261201135046",
+  "url": "https://cdn.jsdelivr.net/gh/largewhite-hub/yingyubaoku@main/yingyubaoku-1.3.4-b20261201135046.apk",
   "notes": [
     "新增「头像」：10 个默认头像，也可用相册照片",
     "新增「答疑」模块：拍照/输入题目，AI 逐步解答",
