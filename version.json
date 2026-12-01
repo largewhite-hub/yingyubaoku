@@ -1,11 +1,11 @@
 {
-  "versionCode": 16,
-  "versionName": "1.3.9",
-  "url": "https://cdn.jsdelivr.net/gh/largewhite-hub/yingyubaoku@main/yingyubaoku-1.3.9-c16.apk",
+  "versionCode": 17,
+  "versionName": "1.3.10",
+  "url": "https://cdn.jsdelivr.net/gh/largewhite-hub/yingyubaoku@main/yingyubaoku-1.3.10-c17.apk",
   "notes": [
-    "修复点「立即更新」报 watchDownloadTimeout 错误",
-    "返回键：先关弹层/回主页，连按两次退出",
-    "主页支持下拉刷新",
-    "登录注册后界面自动刷新"
+    "新增发版自检，避免按钮失效类问题再次上线",
+    "修复文章页打不开、排行榜同步未定义",
+    "完善退出登录入口",
+    "应用内更新流程修复（1.3.7/1.3.8 的点击报错）"
   ]
 }
