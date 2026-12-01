@@ -1,11 +1,11 @@
 {
-  "versionCode": 17,
-  "versionName": "1.3.10",
-  "url": "https://cdn.jsdelivr.net/gh/largewhite-hub/yingyubaoku@main/yingyubaoku-1.3.10-c17.apk",
+  "versionCode": 18,
+  "versionName": "1.4.1",
+  "url": "https://cdn.jsdelivr.net/gh/largewhite-hub/yingyubaoku@main/yingyubaoku-1.4.1-c18.apk",
   "notes": [
-    "新增发版自检，避免按钮失效类问题再次上线",
-    "修复文章页打不开、排行榜同步未定义",
-    "完善退出登录入口",
-    "应用内更新流程修复（1.3.7/1.3.8 的点击报错）"
+    "全功能回归测试通过：更新/账号/登录注册/阅读/查词/答疑/社区/翻译",
+    "所有英文场景都能点词弹小卡片（词条例句、文章、翻译、答疑、作文批改）",
+    "修复「我的」缓存导致子页面卡住、切换账号不弹登录框",
+    "登录注册后自动刷新界面并关闭弹层"
   ]
 }
