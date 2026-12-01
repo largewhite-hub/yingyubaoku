@@ -1,9 +1,10 @@
 {
   "versionCode": 13,
   "versionName": "1.3.6",
-  "url": "https://cdn.jsdelivr.net/gh/largewhite-hub/yingyubaoku@main/yingyubaoku-1.3.6-c13.apk",
+  "url": "https://cdn.jsdelivr.net/gh/largewhite-hub/yingyubaoku@main/yingyubaoku-1.3.6-c13b.apk",
   "notes": [
     "修复社区按钮失效：发帖、切换分区、点赞、删除",
-    "修复排行榜分区切换无响应"
+    "修复排行榜分区切换无响应",
+    "修复应用内更新偶发不提示"
   ]
 }
